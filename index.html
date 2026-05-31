@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio showcasing projects, skills, and experience.">
+    <meta name="theme-color" content="#2c3e50">
+    <title>John Doe - Full Stack Developer & Designer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <nav class="navbar-container">
+            <div class="navbar-brand">
+                <a href="#home" class="logo">JohnDoe.</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="navbar-menu" id="navbarMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#resume" class="nav-link">Resume</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Hi, I'm <span class="highlight">John Doe</span></h1>
+                    <p class="hero-tagline">Full Stack Developer & Creative Designer</p>
+                    <p class="hero-description">
+                        I craft beautiful, functional web experiences that solve real-world problems. 
+                        Let's build something amazing together.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="image/profile.jpg" alt="John Doe - Profile Picture" class="profile-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            With over 5 years of experience in web development and design, I've had the 
+                            privilege of working with startups and established companies to create digital 
+                            solutions that make an impact.
+                        </p>
+                        <p>
+                            I specialize in building responsive, user-centric web applications using modern 
+                            technologies. My passion lies in the intersection of design and functionality, 
+                            where every pixel serves a purpose.
+                        </p>
+                        <p>
+                            When I'm not coding, you can find me exploring new design trends, contributing 
+                            to open-source projects, or sharing knowledge with the developer community.
+                        </p>
+                        <ul class="about-highlights">
+                            <li>🎯 Goal-oriented approach to problem-solving</li>
+                            <li>💡 Creative solutions with clean code</li>
+                            <li>🚀 Performance-focused development</li>
+                            <li>👥 Strong collaboration and communication skills</li>
+                        </ul>
+                    </div>
+                    <aside class="about-stats">
+                        <div class="stat-item">
+                            <h3 class="stat-number">50+</h3>
+                            <p class="stat-label">Projects Completed</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number">30+</h3>
+                            <p class="stat-label">Happy Clients</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number">5+</h3>
+                            <p class="stat-label">Years Experience</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number">100%</h3>
+                            <p class="stat-label">Client Satisfaction</p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Skills & Expertise</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="skills-grid">
+                    <!-- Frontend Skills -->
+                    <article class="skill-category">
+                        <h3 class="skill-category-title">Frontend Development</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">HTML5 & CSS3</li>
+                            <li class="skill-item">JavaScript (ES6+)</li>
+                            <li class="skill-item">React.js</li>
+                            <li class="skill-item">Vue.js</li>
+                            <li class="skill-item">Responsive Design</li>
+                            <li class="skill-item">CSS Frameworks (Bootstrap, Tailwind)</li>
+                        </ul>
+                    </article>
+
+                    <!-- Backend Skills -->
+                    <article class="skill-category">
+                        <h3 class="skill-category-title">Backend Development</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">Node.js & Express</li>
+                            <li class="skill-item">Python & Django</li>
+                            <li class="skill-item">Database Design (SQL, NoSQL)</li>
+                            <li class="skill-item">RESTful APIs</li>
+                            <li class="skill-item">Authentication & Security</li>
+                            <li class="skill-item">Cloud Services (AWS, Firebase)</li>
+                        </ul>
+                    </article>
+
+                    <!-- Tools & Technologies -->
+                    <article class="skill-category">
+                        <h3 class="skill-category-title">Tools & Technologies</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">Git & GitHub</li>
+                            <li class="skill-item">Docker & Deployment</li>
+                            <li class="skill-item">Webpack & Build Tools</li>
+                            <li class="skill-item">Testing (Jest, Mocha)</li>
+                            <li class="skill-item">Figma & Design Tools</li>
+                            <li class="skill-item">DevOps Basics</li>
+                        </ul>
+                    </article>
+
+                    <!-- Soft Skills -->
+                    <article class="skill-category">
+                        <h3 class="skill-category-title">Professional Skills</h3>
+                        <ul class="skill-list">
+                            <li class="skill-item">Project Management</li>
+                            <li class="skill-item">Team Leadership</li>
+                            <li class="skill-item">Client Communication</li>
+                            <li class="skill-item">Problem-Solving</li>
+                            <li class="skill-item">UI/UX Design</li>
+                            <li class="skill-item">Agile Methodologies</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project Card 1 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="image/project-1.jpg" alt="E-Commerce Platform">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="View project details">View Project</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">E-Commerce Platform</h3>
+                            <p class="project-description">
+                                A full-featured e-commerce platform built with React and Node.js, 
+                                featuring product management, secure payments, and real-time inventory.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">Stripe API</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 2 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="image/project-2.jpg" alt="Task Management App">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="View project details">View Project</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Task Management App</h3>
+                            <p class="project-description">
+                                A collaborative task management application with real-time updates, 
+                                team collaboration features, and advanced project organization tools.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">Firebase</span>
+                                <span class="tech-tag">Tailwind CSS</span>
+                                <span class="tech-tag">WebSocket</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 3 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="image/project-3.jpg" alt="Social Analytics Dashboard">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="View project details">View Project</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Social Analytics Dashboard</h3>
+                            <p class="project-description">
+                                An analytics dashboard for tracking social media metrics with 
+                                data visualization, reporting, and performance insights.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Chart.js</span>
+                                <span class="tech-tag">Express</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 4 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="image/project-4.jpg" alt="Weather Forecast App">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="View project details">View Project</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Weather Forecast App</h3>
+                            <p class="project-description">
+                                A responsive weather application with real-time data, 
+                                forecast information, and location-based services.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Weather API</span>
+                                <span class="tech-tag">Geolocation</span>
+                                <span class="tech-tag">CSS3</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 5 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="image/project-5.jpg" alt="Portfolio Website">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="View project details">View Project</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Portfolio Website</h3>
+                            <p class="project-description">
+                                A modern, responsive portfolio website showcasing work, 
+                                skills, and experience with smooth animations and interactions.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Responsive</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 6 -->
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="image/project-6.jpg" alt="Blog Platform">
+                            <div class="project-overlay">
+                                <a href="#" class="project-link" aria-label="View project details">View Project</a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Blog Platform</h3>
+                            <p class="project-description">
+                                A feature-rich blogging platform with markdown support, 
+                                comments, categories, and user authentication.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Next.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">Markdown</span>
+                                <span class="tech-tag">SEO Optimized</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume/CV Section -->
+        <section id="resume" class="resume">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Resume & Experience</h2>
+                    <div class="title-underline"></div>
+                </div>
+                <div class="resume-content">
+                    <!-- Experience -->
+                    <div class="resume-section">
+                        <h3 class="resume-section-title">Professional Experience</h3>
+                        <article class="resume-item">
+                            <div class="resume-header">
+                                <h4 class="resume-position">Senior Full Stack Developer</h4>
+                                <span class="resume-date">2022 - Present</span>
+                            </div>
+                            <p class="resume-company">Tech Innovations Inc.</p>
+                            <p class="resume-description">
+                                Led development of multiple web applications, managed a team of 3 developers, 
+                                and implemented best practices for code quality and performance optimization.
+                            </p>
+                        </article>
+
+                        <article class="resume-item">
+                            <div class="resume-header">
+                                <h4 class="resume-position">Full Stack Developer</h4>
+                                <span class="resume-date">2020 - 2022</span>
+                            </div>
+                            <p class="resume-company">Digital Solutions Ltd.</p>
+                            <p class="resume-description">
+                                Developed and maintained multiple client projects using React, Node.js, and 
+                                various databases. Collaborated with design teams to implement UI/UX designs.
+                            </p>
+                        </article>
+
+                        <article class="resume-item">
+                            <div class="resume-header">
+                                <h4 class="resume-position">Frontend Developer</h4>
+                                <span class="resume-date">2019 - 2020</span>
+                            </div>
+                            <p class="resume-company">Creative Web Studios</p>
+                            <p class="resume-description">
+                                Built responsive web interfaces, optimized performance, and ensured 
+                                cross-browser compatibility for client websites.
+                            </p>
+                        </article>
+                    </div>
+
+                    <!-- Education -->
+                    <div class="resume-section">
+                        <h3 class="resume-section-title">Education</h3>
+                        <article class="resume-item">
+                            <div class="resume-header">
+                                <h4 class="resume-position">Bachelor of Science in Computer Science</h4>
+                                <span class="resume-date">2019</span>
+                            </div>
+                            <p class="resume-company">University of Technology</p>
+                            <p class="resume-description">
+                                Graduated with honors. Focused on web development, software engineering, 
+                                and database management.
+                            </p>
+                        </article>
+
+                        <article class="resume-item">
+                            <div class="resume-header">
+                                <h4 class="resume-position">Full Stack Web Development Bootcamp</h4>
+                                <span class="resume-date">2018</span>
+                            </div>
+                            <p class="resume-company">Code Academy</p>
+                            <p class="resume-description">
+                                Intensive 12-week program covering modern web technologies, best practices, 
+                                and real-world project development.
+                            </p>
+                        </article>
+                    </div>
+
+                    <!-- Certifications -->
+                    <div class="resume-section">
+                        <h3 class="resume-section-title">Certifications</h3>
+                        <ul class="certifications-list">
+                            <li>AWS Certified Solutions Architect - Associate</li>
+                            <li>Google Cloud Professional Data Engineer</li>
+                            <li>React Advanced Developer Certification</li>
+                            <li>Scrum Master Certification (CSM)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="resume-download">
+                    <a href="#" class="btn btn-primary" download>
+                        <span>Download Full Resume</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <div class="title-underline"></div>
+                    <p class="section-subtitle">
+                        Have a project in mind or want to collaborate? I'd love to hear from you!
+                    </p>
+                </div>
+
+                <div class="contact-content">
+                    <!-- Contact Information -->
+                    <aside class="contact-info">
+                        <div class="info-item">
+                            <h3 class="info-title">Email</h3>
+                            <a href="mailto:john@example.com" class="info-link">john@example.com</a>
+                        </div>
+
+                        <div class="info-item">
+                            <h3 class="info-title">Phone</h3>
+                            <a href="tel:+1234567890" class="info-link">+1 (234) 567-8900</a>
+                        </div>
+
+                        <div class="info-item">
+                            <h3 class="info-title">Location</h3>
+                            <p class="info-text">San Francisco, CA, USA</p>
+                        </div>
+
+                        <div class="info-item">
+                            <h3 class="info-title">Follow Me</h3>
+                            <div class="social-links">
+                                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                                    <i class="icon-github">GitHub</i>
+                                </a>
+                                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                                    <i class="icon-linkedin">LinkedIn</i>
+                                </a>
+                                <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Twitter">
+                                    <i class="icon-twitter">Twitter</i>
+                                </a>
+                                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                                    <i class="icon-instagram">Instagram</i>
+                                </a>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <!-- Contact Form -->
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" id="name" name="name" class="form-input" required placeholder="Your Name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" name="email" class="form-input" required placeholder="your@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Subject</label>
+                            <input type="text" id="subject" name="subject" class="form-input" required placeholder="Project Inquiry">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" name="message" class="form-textarea" rows="6" required placeholder="Tell me about your project..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">John Doe</h3>
+                    <p class="footer-text">
+                        Full Stack Developer & Designer crafting beautiful digital experiences.
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 class="footer-heading">Connect</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                        <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+                        <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 John Doe. All rights reserved.</p>
+                <p>Designed & Built with <span class="heart">❤</span> by John Doe</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top">
+        <span>↑</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
